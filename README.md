@@ -13,7 +13,7 @@ The aim is to design and simulate a **Scan D Flip-Flop** using **Verilog HDL** a
 
 ---
 ## Circuit Diagram of MUX-based Scan DFF
-
+ 
 <img width="565" height="228" alt="image" src="https://github.com/user-attachments/assets/39eeb711-569a-433a-8eb7-1c726660de3e" />
 
 
